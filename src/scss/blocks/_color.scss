@@ -1,0 +1,28 @@
+.color{
+	width: 24px;
+	height: 24px;
+	background-color: grey;
+	border-radius: 50%;
+	@include tablet {
+			width: 12px;
+			height: 12px;
+	}
+	&-pink{
+		background-color: var(--pink);
+	}
+	&-red{
+		background-color: var(--state-color-error-light);
+	}
+	&-violet{
+		background-color: var(--violet);
+	}
+	&-blue{
+		background-color: var(--link-color);
+	}
+	&-green{
+		background-color: var(--state-color-success-light);
+	}
+	&-gray{
+		background-color: var(--neutral-gray868686);
+	}
+}

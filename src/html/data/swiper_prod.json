@@ -1,0 +1,38 @@
+[
+	{
+		"img":"01",
+		"title": "Konwaliowa Delikatność",
+		"desc": "Róża",
+		"price": "45",
+		"colors": ["pink", "red", "violet"]
+	},
+	{
+		"img":"02",
+		"title": "Bzowa Delikatność",
+		"desc": "Piwonia",
+		"price": "40",
+		"colors": ["blue", "green", "gray"]
+	},
+	{
+		"img":"03",
+		"title": "Whisky",
+		"desc": "Róża",
+		"price": "45",
+		"colors": ["pink", "red", "violet"]
+	},
+	{
+		"img":"01",
+		"title": "Konwaliowa Delikatność",
+		"desc": "Róża",
+		"price": "45",
+		"colors": ["pink", "red", "violet"]
+	},
+	{
+		"img":"02",
+		"title": "Bzowa Delikatność",
+		"desc": "Piwonia",
+		"price": "40",
+		"colors": ["blue", "green", "gray"]
+	}
+	
+]

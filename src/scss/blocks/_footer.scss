@@ -1,0 +1,13 @@
+.footer {
+	padding: 24px 0 24px 0;
+	&_studio{
+		color: var(--white);
+		font-size: larger;
+		text-align: center;
+	}
+	&_gmail{
+		@include mobile {
+				display: none;
+		}
+	}
+}

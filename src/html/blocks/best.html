@@ -1,0 +1,19 @@
+<section class="best">
+	<div class="container">
+		<div class="best__wrapper">
+			<h2 class="best__wrapper-title title">Bestsellery</h2>
+			<div class="best__wrapper-link">
+				<a href="#" class='btn btn--small'>Zobacz wszystko</a>
+			</div>
+		</div>
+		<div class="best__cards">
+			<div class="swiper">
+				<div class="swiper-wrapper">
+					<!-- Slides -->
+			 		@@loop('blocks/card.html', './data/swiper_prod.json')
+				</div>
+				<div class="swiper-pagination"></div>
+			</div>
+		</div>
+	</div>
+</section>

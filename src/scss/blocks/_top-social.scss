@@ -1,0 +1,40 @@
+.top-social{
+	position: relative;
+	z-index: 100;
+	background: var(--primary-primary900);
+	&_wrapper{
+		display: flex;
+		flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+		&-items{
+			display: flex;
+			flex-direction: row;
+    	flex-wrap: nowrap;
+    	justify-content: center;
+    	align-items: center;
+			padding: 8px 0 7px 0;
+			li{
+				list-style: none;
+				padding-right: 15px;
+				
+			}
+		}
+		&-kontakts{
+			display: flex;
+			flex-direction: row;
+			flex-wrap: nowrap;
+			justify-content: space-between;
+			align-items: center;
+			width: 110px;
+
+		
+			&_kontakt{
+				a{
+					color: var(--white);
+				}
+			}
+		}
+	}
+}

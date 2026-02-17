@@ -1,0 +1,63 @@
+.header {
+	position: relative;
+	z-index: 100;
+	padding: 5px 0 5px;
+	background-color: #fff;
+
+	&__row {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+	&__logo{
+		width: 100px;
+		flex-shrink: 0; // чтоб лого не сжималось
+	}
+	&__account{
+		ul{
+			display: flex;
+			align-items: center;
+			gap: 24px;
+			li{
+				a{
+					display: inline-block;
+					height: 24px;
+				}
+				a:hover{
+					background: var(--neutral-grayededed);
+				}
+			}
+		}
+		.mobile-nav-btn{
+			display: none;
+
+			@include mobile {
+					display: block;
+			}
+		}
+		&-first{
+			margin-left: auto;
+			margin-right: 24px;
+
+			@include mobile {
+			order: -1;
+			margin-left: unset;
+			}
+		}
+
+		
+	}
+	&__nav{
+		margin-left: auto;
+		&-btn{
+			display: none;
+		}
+		@include mobile {
+			display: none;
+	}
+	}
+
+	@include mobile {
+			padding: 4px 0 8px 0;
+	}
+}

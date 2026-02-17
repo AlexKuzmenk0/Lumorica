@@ -1,0 +1,25 @@
+/* Base */
+@import './base/reset';
+@import './base/vars';
+@import './base/mixins';
+@import './base/fontsAutoGen';
+@import './base/base';
+@import './base/utils'; // Тест на ошибку
+@import './base/containers';
+
+html, body{
+height: 100%;
+}
+.wrapper{
+min-height: 100%;
+display: flex;
+flex-direction: column;
+background-color: var(--primary-primary25);
+}
+
+/* Blocks */
+@import './blocks/*.scss';
+
+/* Pages */
+
+

@@ -1,0 +1,10 @@
+.main{
+	display: flex;
+	flex-direction: column;
+	gap: 88px;
+	flex: 1 1 auto;
+
+	@include mobile {
+			gap: 24px;
+	}
+}

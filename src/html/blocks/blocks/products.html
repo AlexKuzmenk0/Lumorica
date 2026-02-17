@@ -1,0 +1,26 @@
+<div class="products">
+	<article class='card'>
+		<div class="card__fav">
+			<button class='card__fav-btn'>
+				<svg class="icon icon--favorite">
+					<use href="./img/svgsprite/sprite.symbol.svg#favorite"></use>
+				</svg>
+			</button>
+		</div>
+		<div class="card__picture">
+			<img src="./../../../img/best/best_@@img.jpg" alt="Konwaliowa Delikatność" class='card__picture-img'>
+		</div>
+		<div class="card__body">
+			<h3 class="card__body-title"><a href="#">@@title</a></h3>
+			<div class="card__body-cols">
+				<div class="card__body-cols-desc">@@desc</div>
+				<div class="card__body-cols-price">@@price zł</div>
+			</div>
+			<div class="card__colors">
+				@@for(var i = 0; i < context.colors.length; i++){
+				<div class="color color-`+context.colors[i]+`"></div>
+				}
+			</div>
+		</div>
+	</article>
+</div>

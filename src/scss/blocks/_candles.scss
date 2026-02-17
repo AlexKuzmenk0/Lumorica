@@ -1,0 +1,9 @@
+.candles{
+	display: grid;
+	grid-template-columns: repeat(3, 400px);
+	grid-row-gap: 20px;
+	grid-column-gap: 10px;
+	justify-content: center;
+	background-color: var(--primary-primary-600);
+	padding: 20px 0 20px 0;
+}

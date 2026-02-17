@@ -1,0 +1,38 @@
+.icons-wrapper {
+	padding: 30px 0;
+	display: flex;
+	column-gap: 30px;
+}
+
+.icon {
+	fill: transparent;
+	stroke: transparent;
+	width: 24px;
+	height: 24px;
+
+
+	&--search{
+		fill: var(--black);
+	}
+	&--favorite{
+		stroke: var(--black);
+		fill: var(--page-bg);
+	}
+	&--bag{
+		fill: var(--black);
+	}
+	&--menu{
+		fill: var(--black);
+	}
+}
+
+.icon--arrow_down{
+	fill: var(--black);
+}
+.active .icon--arrow_up{
+	transform: rotate(-180deg);
+}
+.icon--arrow_up{
+	transition: all 0.2s ease-in;
+}
+
